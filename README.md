@@ -1,0 +1,32 @@
+# Barking for a Better Punjab — Website
+
+Static, dependency-free site (HTML + CSS + vanilla JS). No build step.
+
+## Files
+- `index.html` – all 9 sections (Hero, Announcement, Services, About, Team, FAQ, Contact, Map, Footer), SEO/OG meta, JSON-LD
+- `styles.css` – design system (brand yellow #FFBE3D + tints, cream backgrounds), responsive at 1024 / 900 / 600px
+- `main.js` – mobile menu, scroll reveals, counters, FAQ accordion, contact form validation + submission
+- `assets/img/` – logo, team photos, optimized WebP imagery, favicon/OG image
+- `vercel.json` – caching + security headers
+
+## Deploy (Vercel)
+    npm i -g vercel
+    cd site
+    vercel login
+    vercel --prod
+Vercel prints the live URL. To use the real domain: Vercel → Project → Settings → Domains → add `barkingforabetterpunjab.org` and update DNS as shown.
+
+Alternative: drag the `site` folder onto https://app.netlify.com/drop.
+
+## Future updates
+Edit text in `index.html`, then run `vercel --prod` again (or connect the folder to a GitHub repo in Vercel for auto-deploy on push).
+- Announcement bar: edit the two identical `.announce__row` blocks.
+- Impact counters: change the `data-count` values in the hero `.stats` list.
+- Team: copy one `<article class="person">` block.
+
+## Contact form
+Submits via FormSubmit (https://formsubmit.co) to barkingforabetterpunjab@gmail.com.
+**One-time step:** the first submission triggers an activation email to that inbox; click "Activate Form" and all later messages are delivered. To change the recipient, replace the email in `main.js` (fetch URL) and the `<form action>`.
+
+## Donate / Adopt links
+Payments still go through the existing donation pages (barkingforabetterpunjab.org/donate-now/ and /donate-india/), since those hold the live Stripe/PayPal setup. If this site replaces the old WordPress site on the same domain, move those pages (or the payment links) over first.
