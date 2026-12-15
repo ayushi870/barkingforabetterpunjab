@@ -296,6 +296,12 @@ details p{font-size:.92rem;color:var(--muted);margin-top:10px}
 .js .reveal.in{opacity:1;transform:none}
 
 /* Tablet */
+@media (min-width:901px) and (max-width:1180px){
+  .nav__links{gap:2px}
+  .nav__links a:not(.btn){padding:10px 9px;font-size:.95rem}
+  .nav__logo img{height:36px}
+  .nav__cta{padding:0 18px;margin-left:4px}
+}
 @media (max-width:1024px){
   .cards{grid-template-columns:repeat(2,1fr)}
   .people{grid-template-columns:repeat(2,1fr)}
