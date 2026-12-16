@@ -30,3 +30,14 @@ Submits via FormSubmit (https://formsubmit.co) to barkingforabetterpunjab@gmail.
 
 ## Donate / Adopt links
 Payments still go through the existing donation pages (barkingforabetterpunjab.org/donate-now/ and /donate-india/), since those hold the live Stripe/PayPal setup. If this site replaces the old WordPress site on the same domain, move those pages (or the payment links) over first.
+
+## Pages
+- `index.html` – homepage
+- `donors.html` – donor appreciation wall (100 donors)
+- `donate.html` – donation details, split into USA (Zelle, ACH, card) and India (UPI, NEFT/IMPS/RTGS via Spherule Foundation). Copy buttons use the `data-copy` attribute: if an account detail changes, update both the visible text and the `data-copy` value.
+
+## Pending client content
+- **Dr. Parminder Aulakh (Board Member)** – the card in `index.html` (`id="dr-parminder-aulakh"`) shows initials until the photo and biography arrive. The HTML comment just above the card explains where to put `assets/img/team-aulakh.webp` and the bio.
+
+## Statistics
+Sterilization and vaccination figures (2,155 / 2,250) are for the reporting period May 2026 – November 2026 and are labelled as such in the hero, announcement bar and report panel. The May–June 2026 operational update is kept as a separate, labelled earlier report.

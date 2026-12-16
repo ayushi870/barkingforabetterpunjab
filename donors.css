@@ -1,6 +1,6 @@
 /* Donor Appreciation page — builds on styles.css tokens only */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.nav__links a[aria-current="page"]{background:var(--y-100);font-weight:700}
+.nav__links a[aria-current="page"]:not(.btn){background:var(--y-100);font-weight:700}
 
 /* Hero */
 .dhero{position:relative;overflow:hidden;padding:clamp(64px,9vw,120px) 0 clamp(64px,8vw,104px);text-align:center;background:

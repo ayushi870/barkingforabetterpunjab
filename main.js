@@ -42,7 +42,7 @@
       const el = en.target, end = +el.dataset.count, t0 = performance.now(), dur = 1600;
       const tick = now => {
         const p = Math.min((now - t0) / dur, 1);
-        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US');
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick); co.unobserve(el);

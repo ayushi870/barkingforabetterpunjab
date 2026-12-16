@@ -363,3 +363,26 @@ details p{font-size:.92rem;color:var(--muted);margin-top:10px}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* Reporting period labels & board member placeholder */
+.stats em small{font-size:.78rem;color:var(--y-800);font-weight:700;letter-spacing:.02em}
+.stats__note{font-size:.82rem;color:var(--muted);margin:14px 0 0}
+.announce__row a{color:var(--ink);font-weight:700}
+.impact--report{background:var(--y);color:var(--ink);border:2px solid var(--ink)}
+.impact--report::after{background:#fff;opacity:.25}
+.impact--report .eyebrow{color:var(--ink)}
+.impact--report .eyebrow::before{background:var(--ink)}
+.impact--report h3 span{color:var(--ink);font-weight:500}
+.impact--report .impact__nums li{border-top-color:var(--ink)}
+.impact--report .impact__nums strong{color:var(--ink)}
+.impact--report .impact__nums em{color:var(--ink-2)}
+.impact__nums--2{grid-template-columns:repeat(2,1fr)}
+.impact__period{margin:0;font-weight:500;position:relative;z-index:1}
+.impact--past{margin-top:24px}
+.person__pending{font-size:.9rem;color:var(--muted);font-style:italic;margin:0}
+@media (min-width:1025px){
+  .people .person--join{grid-column:1/-1;flex-direction:row;align-items:center;gap:28px}
+  .person--join h3{margin:0;flex:none}
+  .person--join p{margin:0;flex:1}
+  .person--join .btn{margin:0;align-self:center}
+}
