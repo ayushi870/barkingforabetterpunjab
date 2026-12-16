@@ -17,9 +17,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="donors.css">
-<link rel="stylesheet" href="donate.css">
+<link rel="stylesheet" href="styles.css?v=20261216">
+<link rel="stylesheet" href="donors.css?v=20261216">
+<link rel="stylesheet" href="donate.css?v=20261216">
 </head>
 <body class="page-donate">
 <a class="skip" href="#main">Skip to content</a>
@@ -91,14 +91,16 @@
     </header>
     <p class="gv-intro zf__intro reveal">Choose an amount, add your details and pay securely — all without leaving this page.</p>
 
-    <div class="zf reveal">
+    <div class="zf" style="position:relative;overflow:hidden;width:100%;max-width:880px;height:1300px;margin:0 auto">
       <div class="zf__loading" aria-hidden="true">
         <svg class="zf__paw"><use href="#paw"/></svg>
         <span>Loading secure donation form…</span>
       </div>
       <iframe class="zf__frame" title="Donation form powered by Zeffy"
-              src="https://www.zeffy.com/en-US/embed/donation-form/caring-for-paws-protecting-communities?modal=true"
-              allowtransparency="true" allow="payment"></iframe>
+              style="position:absolute;inset:0;width:100%;height:100%;border:0"
+              src="https://www.zeffy.com/en-US/embed/donation-form/caring-for-paws-protecting-communities"
+              allowpaymentrequest allowtransparency="true" allow="payment"
+              onload="this.parentNode.classList.add('is-loaded')"></iframe>
     </div>
     <p class="zf__note">Donating from the USA by bank or Zelle, or from India by UPI or bank transfer? See the <a href="#usa">USA options</a> and <a href="#india">India options</a> below.</p>
   </div>
@@ -312,7 +314,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <a href="#top" class="totop" aria-label="Back to top">↑</a>
-<script src="main.js" defer></script>
-<script src="donate.js" defer></script>
+<script src="main.js?v=20261216" defer></script>
+<script src="donate.js?v=20261216" defer></script>
 </body>
 </html>
