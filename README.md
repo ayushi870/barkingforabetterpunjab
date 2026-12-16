@@ -41,3 +41,11 @@ Payments still go through the existing donation pages (barkingforabetterpunjab.o
 
 ## Statistics
 Sterilization and vaccination figures (2,155 / 2,250) are for the reporting period May 2026 – November 2026 and are labelled as such in the hero, announcement bar and report panel. The May–June 2026 operational update is kept as a separate, labelled earlier report.
+
+## Online donation form (donate.html#give-online)
+Mirrors the old GiveWP form: $250 / $500 / $1,000 (default) / $1,500 / $2,000 / Custom Amount, First Name*, Last Name, Email*, payment method (Stripe - Credit Card, Stripe - Checkout, Stripe - SEPA Direct Debit, Stripe - BECS Direct Debit, PayPal) and a live Donation Total. The old form's "Test Donation" gateway is intentionally not offered.
+
+This is a static site, so payments are processed by the providers' own hosted pages. Configure them in `donate-config.js` (public links/IDs only — never secret keys):
+- `stripe.card / checkout / sepa / becs` – a Stripe Payment Link with "customers choose what to pay"; the form adds the amount and email.
+- `paypal.hostedButtonId` or `paypal.businessEmail` – PayPal Donate.
+Until a gateway is configured, the form hands the donor to the existing live GiveWP form (`givewpFormUrl`) to finish paying.

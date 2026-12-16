@@ -60,6 +60,11 @@
     </article>
 
     <nav class="gv-choose reveal" aria-label="Choose where you are donating from">
+      <a href="#give-online" class="gv-choose__btn gv-choose__btn--online">
+        <span class="gv-flag" aria-hidden="true">💳</span>
+        <span><b>Donate online</b><small>Card · Stripe · SEPA · BECS · PayPal</small></span>
+        <i aria-hidden="true">↓</i>
+      </a>
       <a href="#usa" class="gv-choose__btn">
         <span class="gv-flag" aria-hidden="true">🇺🇸</span>
         <span><b>Donating from the USA</b><small>Zelle · ACH bank transfer · Card</small></span>
@@ -71,6 +76,85 @@
         <i aria-hidden="true">↓</i>
       </a>
     </nav>
+  </div>
+</section>
+
+<!-- ============ ONLINE DONATION FORM (card, bank debit, PayPal) ============ -->
+<section class="gf" id="give-online" aria-labelledby="gf-title">
+  <div class="wrap">
+    <header class="gv-head reveal">
+      <h2 id="gf-title"><span aria-hidden="true">💳</span> DONATE ONLINE</h2>
+      <span class="gv-tag gv-tag--intl">USD · International donors · Card, bank debit or PayPal</span>
+    </header>
+
+    <form class="gf__form reveal" id="donation-form" novalidate aria-describedby="gf-secure">
+      <div class="gf__main">
+        <fieldset class="gf__block">
+          <legend>Donation for Dogs</legend>
+          <div class="gf__amount-display">
+            <label for="gf-amount" class="sr-only">Donation amount in US dollars</label>
+            <span class="gf__cur" aria-hidden="true">$</span>
+            <input id="gf-amount" name="amount" type="text" inputmode="decimal" autocomplete="transaction-amount" value="1,000.00" aria-describedby="gf-amount-err">
+          </div>
+          <p class="gf__hint">Donation Amount:</p>
+          <div class="gf__levels" role="radiogroup" aria-label="Donation Amount">
+            <label class="gf__lvl"><input type="radio" name="level" value="250"><span>$250.00</span></label>
+            <label class="gf__lvl"><input type="radio" name="level" value="500"><span>$500.00</span></label>
+            <label class="gf__lvl"><input type="radio" name="level" value="1000" checked><span>$1,000.00</span></label>
+            <label class="gf__lvl"><input type="radio" name="level" value="1500"><span>$1,500.00</span></label>
+            <label class="gf__lvl"><input type="radio" name="level" value="2000"><span>$2,000.00</span></label>
+            <label class="gf__lvl"><input type="radio" name="level" value="custom"><span>Custom Amount</span></label>
+          </div>
+          <small class="err" id="gf-amount-err" aria-live="polite"></small>
+        </fieldset>
+
+        <fieldset class="gf__block">
+          <legend>Select Payment Method</legend>
+          <div class="gf__methods">
+            <label class="gf__m"><input type="radio" name="method" value="stripe" checked><span class="gf__m-ic" aria-hidden="true">💳</span><span><b>Stripe - Credit Card</b><small>Visa, Mastercard, Amex and more</small></span></label>
+            <label class="gf__m"><input type="radio" name="method" value="stripe_checkout"><span class="gf__m-ic" aria-hidden="true">🔒</span><span><b>Stripe - Checkout</b><small>Stripe’s hosted secure checkout page</small></span></label>
+            <label class="gf__m"><input type="radio" name="method" value="stripe_sepa"><span class="gf__m-ic" aria-hidden="true">🇪🇺</span><span><b>Stripe - SEPA Direct Debit</b><small>For euro bank accounts (SEPA area)</small></span></label>
+            <label class="gf__m"><input type="radio" name="method" value="stripe_becs"><span class="gf__m-ic" aria-hidden="true">🇦🇺</span><span><b>Stripe - BECS Direct Debit</b><small>For Australian bank accounts</small></span></label>
+            <label class="gf__m"><input type="radio" name="method" value="paypal"><span class="gf__m-ic" aria-hidden="true">🅿️</span><span><b>PayPal</b><small>Pay with your PayPal account</small></span></label>
+          </div>
+          <p class="gf__info" id="gf-info" aria-live="polite"></p>
+          <p class="gf__alt">Donating from the USA by bank or Zelle, or from India by UPI or bank transfer? <a href="#usa">USA options</a> · <a href="#india">India options</a></p>
+        </fieldset>
+
+        <fieldset class="gf__block">
+          <legend>Personal Info</legend>
+          <div class="row2">
+            <div class="field">
+              <label for="gf-first">First Name <span aria-hidden="true">*</span></label>
+              <input id="gf-first" name="first" type="text" autocomplete="given-name" required placeholder="First Name">
+              <small class="err" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="gf-last">Last Name</label>
+              <input id="gf-last" name="last" type="text" autocomplete="family-name" placeholder="Last Name">
+              <small class="err" aria-live="polite"></small>
+            </div>
+          </div>
+          <div class="field">
+            <label for="gf-email">Email Address <span aria-hidden="true">*</span></label>
+            <input id="gf-email" name="email" type="email" autocomplete="email" required placeholder="Email Address">
+            <small class="err" aria-live="polite"></small>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="gf__summary" aria-label="Donation summary">
+        <h3>Your donation</h3>
+        <dl>
+          <div><dt>Donation Amount</dt><dd id="gf-sum-amount">$1,000.00</dd></div>
+          <div><dt>Payment Method</dt><dd id="gf-sum-method">Stripe - Credit Card</dd></div>
+        </dl>
+        <p class="gf__total">Donation Total: <strong id="gf-total">$1,000.00</strong></p>
+        <button type="submit" class="btn btn--primary btn--block" id="gf-submit">Donate Now <span aria-hidden="true">→</span></button>
+        <p class="gf__secure" id="gf-secure"><span aria-hidden="true">🔒</span> Card and bank details are entered only on the payment provider’s secure page — never on this website.</p>
+        <div class="gf__status" id="gf-status" role="status" aria-live="polite" hidden></div>
+      </aside>
+    </form>
   </div>
 </section>
 
@@ -236,7 +320,7 @@
   <div class="wrap">
     <div class="footer__cta">
       <h2>Every surgery changes a life.</h2>
-      <a href="#usa" class="btn btn--primary">Donate Now <span aria-hidden="true">→</span></a>
+      <a href="#give-online" class="btn btn--primary">Donate Now <span aria-hidden="true">→</span></a>
     </div>
     <div class="footer__grid">
       <div class="footer__brand">
@@ -283,6 +367,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <a href="#top" class="totop" aria-label="Back to top">↑</a>
 <script src="main.js" defer></script>
+<script src="donate-config.js" defer></script>
+<script src="donate-form.js" defer></script>
 <script src="donate.js" defer></script>
 </body>
 </html>
