@@ -386,3 +386,10 @@ details p{font-size:.92rem;color:var(--muted);margin-top:10px}
   .person--join p{margin:0;flex:1}
   .person--join .btn{margin:0;align-self:center}
 }
+
+/* Progress report download */
+.impact__dl{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(0,0,0,.15)}
+.impact__dl-view{color:var(--ink);font-weight:700;text-underline-offset:4px}
+.impact__dl-view:hover{text-decoration-thickness:2px}
+.impact__dl small{flex-basis:100%;color:rgba(0,0,0,.7);font-size:.88rem}
+@media (max-width:600px){.impact__dl .btn{width:100%;padding:0 16px;font-size:.95rem}}
