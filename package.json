@@ -1,7 +1,0 @@
-{
-  "name": "barkingforabetterpunjab",
-  "private": true,
-  "description": "Static site; api/contact.js is a Vercel serverless function that sends contact form email via SMTP.",
-  "dependencies": { "nodemailer": "^6.9.16" },
-  "engines": { "node": ">=18" }
-}
