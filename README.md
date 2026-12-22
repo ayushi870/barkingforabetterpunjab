@@ -46,3 +46,12 @@ Sterilization and vaccination figures (2,155 / 2,250) are for the reporting peri
 Uses the organisation's existing Zeffy campaign through Zeffy's official iframe embed — the same embed code as the old site:
 `https://www.zeffy.com/en-US/embed/donation-form/caring-for-paws-protecting-communities?modal=true`
 Amounts, payment methods, donor fields, receipts and payouts are all managed in the Zeffy dashboard; nothing payment-related is stored in this repo. The iframe box height is set in `donate.css` (`.zf`).
+
+## Custom domain
+
+`CNAME` sets the GitHub Pages custom domain to `barkingforabetterpunjab.org` (www redirects to it).
+GoDaddy DNS: four A records on `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; CNAME `www` → `ayushi870.github.io`.
+
+`privacy-policy/` and `terms-conditions/` are static copies of the former WordPress pages, so their URLs keep working.
+
+Contact form recipient (FormSubmit) is set in two places: `main.js` (AJAX endpoint) and the `action` of `#contact-form` in `index.html`. The permanent recipient is barkingforabetterpunjab@gmail.com.
