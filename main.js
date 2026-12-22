@@ -98,7 +98,7 @@
     submit.disabled = true; const label = submit.innerHTML; submit.textContent = 'Sending…';
     try {
       const data = Object.fromEntries(new FormData(form));
-      const res = await fetch('https://formsubmit.co/ajax/ayushi@vsavetmedia.com', {
+      const res = await fetch('https://formsubmit.co/ajax/barkingforabetterpunjab@gmail.com', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data)
       });
