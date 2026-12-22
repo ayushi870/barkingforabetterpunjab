@@ -426,3 +426,10 @@ details p{font-size:.92rem;color:var(--muted);margin-top:10px}
 .legal__doc a{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
 @media (max-width:600px){.legal__doc{box-shadow:6px 6px 0 var(--y);border-radius:var(--r)}}
 @media (max-width:900px){.footer{padding-bottom:96px}}
+/* Sponsor: text and logo inline */
+.footer__sponsor{flex-direction:row;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:nowrap}
+.footer__sponsor p{white-space:nowrap;line-height:1}
+.footer__sponsor img{width:150px;flex:0 0 auto}
+@media (max-width:900px){.footer__sponsor{justify-content:flex-end}}
+@media (max-width:600px){.footer__sponsor{flex-direction:row;justify-content:center;gap:12px}.footer__sponsor p{font-size:.7rem;letter-spacing:.1em}.footer__sponsor img{width:120px}}
+@media (max-width:360px){.footer__sponsor{gap:10px}.footer__sponsor p{font-size:.64rem;letter-spacing:.06em}.footer__sponsor img{width:104px}}
